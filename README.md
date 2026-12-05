@@ -1,4 +1,4 @@
-# Hi, I'm Mohd Atif Khan 👋
+# Hi, I'm Mohd Atif Khan!!!!
 
 **Independent AI Researcher · Automation Engineer I @ Air Arabia**
 
@@ -9,9 +9,9 @@ Most of my research lives in the gap between an impressive benchmark and a model
 
 ---
 
-## 🔬 What I'm working on
+##  What I'm working on
 
-### 1. Can open AI models code medical diagnoses? 🏥
+### 1. Can open AI models code medical diagnoses? 
 **ICD-10-CM coding with open-weight LLMs**
 
 Every hospital visit ends in a set of diagnosis codes, the same codes that drive billing, statistics and care planning. Assigning them by hand is slow and expensive. I tested whether open models that a hospital can run on its own hardware, keeping patient data in-house, can do this job.
@@ -20,13 +20,13 @@ Every hospital visit ends in a set of diagnosis codes, the same codes that drive
 - Tested **five open-weight models**, including medical and general-purpose ones
 - Built a reproducible pipeline: synthetic clinical notes, the official FY2024 ICD-10-CM code list, strict output parsing, and checks for *invented* codes as well as *wrong* ones
 
-📄 *Zero-Shot, Few-Shot, or Retrieval-Augmented? Prompting Strategies for ICD-10 Coding with Open-Weight LLMs*
-🔗 Code: [ICD-10-diagnosis-codes](https://github.com/atifkhan78666/ICD-10-diagnosis-codes)
-📌 *[Add publication details and manuscript link]*
+ *Zero-Shot, Few-Shot, or Retrieval-Augmented? Prompting Strategies for ICD-10 Coding with Open-Weight LLMs*
+ Code: [ICD-10-diagnosis-codes](https://github.com/atifkhan78666/ICD-10-diagnosis-codes)
+ *[Add publication details and manuscript link]*
 
 ---
 
-### 2. What do we lose when we shrink a model? ⚖️
+### 2. What do we lose when we shrink a model? 
 **The impact of quantization on clinical coding** · *In progress*
 
 To run on modest hardware, models are often compressed: their billions of numbers are stored with fewer bits. That saves a lot of memory. But every rounded number carries a tiny error, and billions of tiny errors can quietly change a decision.
@@ -43,7 +43,7 @@ Guiding question: *is the compressed model still the same coder, or just a simil
 
 ---
 
-## 🧭 Research interests
+## Research interests
 
 | Area | What draws me to it |
 |---|---|
@@ -55,21 +55,21 @@ Guiding question: *is the compressed model still the same coder, or just a simil
 
 ---
 
-## 💼 By day
+## By day
 
-**Automation Engineer I — Air Arabia** ✈️
+**Automation Engineer I — Air Arabia** 
 
 I design enterprise automations with **Automation Anywhere (RPA)**, streamline business processes, and contribute to **Agentic AI** initiatives. It's where I learned that a system is only as good as its behaviour on an ordinary Tuesday, a lesson I bring into every research project.
 
 ---
 
-## 🛠️ Toolbox
+## Toolbox
 
 `Python` · `PyTorch` · `Hugging Face Transformers` · `bitsandbytes` · `llm-compressor (GPTQ / AWQ)` · `LangGraph` · `FastAPI` · `SQL` · `RAG` · `Knowledge Graphs` · `Multi-Agent Systems` · `Automation Anywhere` · `Kaggle`
 
 ---
 
-## 🌱 What I believe
+## What I believe
 
 - **A good evaluation is worth more than a good demo.**
 - **Report the uncomfortable results too.** They are often the useful ones.
@@ -77,13 +77,13 @@ I design enterprise automations with **Automation Anywhere (RPA)**, streamline b
 
 ---
 
-## 🤝 Let's connect
+## Let's connect
 
 I'm always happy to talk about LLM evaluation, healthcare AI, efficient inference or agentic systems, or to collaborate on research.
 
-- 💻 GitHub: [atifkhan78666](https://github.com/atifkhan78666)
-- 💼 LinkedIn: *[Add LinkedIn URL]*
-- 🎓 Google Scholar: *[Add profile URL]*
-- 🆔 ORCID: *[Add ORCID URL]*
+-  GitHub: [atifkhan78666](https://github.com/atifkhan78666)
+-  LinkedIn: *[Add LinkedIn URL]*
+-  Google Scholar: *[Add profile URL]*
+-  ORCID: *[Add ORCID URL]*
 
 *Curious by nature, careful by choice.* ✨
