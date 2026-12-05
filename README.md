@@ -82,8 +82,8 @@ I design enterprise automations with **Automation Anywhere (RPA)**, streamline b
 I'm always happy to talk about LLM evaluation, healthcare AI, efficient inference or agentic systems, or to collaborate on research.
 
 -  GitHub: [atifkhan78666](https://github.com/atifkhan78666)
--  LinkedIn: *[Add LinkedIn URL]*
--  Google Scholar: *[Add profile URL]*
--  ORCID: *[Add ORCID URL]*
+-  LinkedIn: *[linkedin.com/in/mohd-atif-khan-175043227]*
+-  Google Scholar: *[]*
+-  ORCID: *[]*
 
 *Curious by nature, careful by choice.* ✨
